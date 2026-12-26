@@ -34,6 +34,8 @@ Use the search bar to find specific types of apps, browse by category, or just s
 
 ## ✨ Key Features
 
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
+
 ### 📱 Comprehensive Collection
 With over 1,600 repositories cataloged, you'll find everything from simple utility apps to complex AI platforms. The collection spans multiple categories including:
 - Android applications
